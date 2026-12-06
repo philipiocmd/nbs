@@ -7,9 +7,115 @@
 :root{color-scheme:dark;--bg:#101713;--panel:#18221d;--panel2:#202c25;--line:#304137;--text:#e7f2e9;--muted:#9aafa0;--accent:#63d58b;--accent2:#2eaa61;--danger:#e87575;--cell:28px;--row:22px}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.4 system-ui,Segoe UI,sans-serif;overflow:hidden}button,input,select{font:inherit;color:inherit}button{background:var(--panel2);border:1px solid var(--line);border-radius:7px;padding:7px 11px;cursor:pointer}button:hover{border-color:var(--accent);background:#29392f}button.primary{background:var(--accent2);border-color:var(--accent2);color:#07160c;font-weight:700}button:disabled{opacity:.4;cursor:not-allowed}input,select{background:#111a15;border:1px solid var(--line);border-radius:6px;padding:6px;min-width:0}input[type=range]{padding:0;accent-color:var(--accent)}.app{height:100dvh;display:grid;grid-template-rows:48px 46px 1fr 28px}.top{display:flex;align-items:center;gap:10px;padding:0 14px;border-bottom:1px solid var(--line);background:#141e18}.brand{font-weight:800;letter-spacing:.3px;color:var(--accent);font-size:16px}.brand span{color:var(--text);font-weight:500}.spacer{flex:1}.toolbar{display:flex;align-items:center;gap:7px;padding:6px 12px;border-bottom:1px solid var(--line);background:var(--panel)}.toolbar .sep{height:25px;border-left:1px solid var(--line);margin:0 3px}.toolbar label{color:var(--muted);font-size:12px;display:flex;align-items:center;gap:5px}.toolbar input{width:72px}.main{display:grid;grid-template-columns:235px minmax(0,1fr) 245px;min-height:0}.sidebar,.inspector{background:var(--panel);min-height:0;overflow:auto;padding:12px;border-right:1px solid var(--line)}.inspector{border-right:0;border-left:1px solid var(--line)}h3{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--muted);margin:4px 0 10px}.section{border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:13px}.layer{display:flex;align-items:center;gap:6px;padding:7px;border:1px solid transparent;border-radius:7px;cursor:pointer;margin:3px 0}.layer.active{background:#26382c;border-color:#477b55}.layer .lname{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mini{padding:3px 6px;font-size:11px}.toggle{width:25px;height:25px;padding:0}.work{min-width:0;min-height:0;display:flex;flex-direction:column}.timeline{height:31px;flex:none;background:#17221b;border-bottom:1px solid var(--line);display:flex;align-items:center;overflow:hidden;padding-left:58px}.ticks{display:flex}.tick{width:var(--cell);font-size:10px;color:#83988a;text-align:left;border-left:1px solid #34463a;padding-left:3px}.editor{flex:1;min-height:0;display:flex;overflow:auto;position:relative}.piano{width:58px;flex:none;position:sticky;left:0;background:#1a251e;z-index:3;border-right:1px solid var(--line)}.key{height:var(--row);font-size:10px;text-align:right;padding:3px 7px 0 0;border-bottom:1px solid #29372e;color:#a7b9ab;cursor:pointer}.key.black{background:#101713;color:#d0ddd2}.grid{position:relative;min-width:max-content;background-color:#131d17;background-image:linear-gradient(to right,#2a3b30 1px,transparent 1px),linear-gradient(to bottom,#25352b 1px,transparent 1px);background-size:var(--cell) var(--row);touch-action:pan-x pan-y}.measure{position:absolute;top:0;bottom:0;border-left:2px solid #526b59;pointer-events:none}.note{position:absolute;height:calc(var(--row) - 3px);min-width:7px;border-radius:4px;background:#5fcf85;border:1px solid #a0f2b6;box-shadow:0 1px 4px #0007;cursor:grab;z-index:2}.note.selected{outline:2px solid #fff;z-index:4}.note.out{background:#d78c58;border-color:#ffd0a4}.note .handle{position:absolute;right:0;top:0;width:5px;height:100%;cursor:ew-resize;background:#ffffff35}.empty{color:var(--muted);font-size:12px}.field{display:flex;flex-direction:column;gap:4px;margin:9px 0}.field label{font-size:12px;color:var(--muted)}.field input,.field select{width:100%}.status{background:#141e18;border-top:1px solid var(--line);display:flex;align-items:center;padding:0 10px;gap:15px;font-size:11px;color:var(--muted)}.status .right{margin-left:auto}.modal{position:fixed;inset:0;background:#0009;display:none;align-items:center;justify-content:center;z-index:10}.dialog{width:min(520px,92vw);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 20px 70px #0009}.dialog h2{margin:0 0 10px}.dialog p{color:var(--muted)}.actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.light{--bg:#eef3ef;--panel:#fff;--panel2:#edf3ee;--line:#cbd8ce;--text:#17241b;--muted:#5e7163}.light .top,.light .toolbar,.light .status{background:#f7faf7}.light .grid{background-color:#f8fbf8;background-image:linear-gradient(to right,#d6e1d8 1px,transparent 1px),linear-gradient(to bottom,#dce6de 1px,transparent 1px)}.light .piano,.light .timeline{background:#edf4ee}.light input,.light select{background:white;color:#17241b}.blackout{--bg:#000;--panel:#050505;--panel2:#101010;--line:#252525;--text:#eee;--muted:#888;--accent:#fff}.blackout .top,.blackout .toolbar,.blackout .status{background:#000}.blackout .grid{background-color:#000;background-image:linear-gradient(to right,#222 1px,transparent 1px),linear-gradient(to bottom,#171717 1px,transparent 1px)}
 @media(max-width:900px){.main{grid-template-columns:180px minmax(0,1fr)}.inspector{display:none}.toolbar{overflow:auto}.brand span{display:none}}@media(max-width:620px){.main{grid-template-columns:1fr}.sidebar{display:none}.toolbar button{white-space:nowrap}}
+
+/* Desktop-accurate OpenNBS-inspired presentation layer. Existing app controls and logic remain intact. */
+:root{
+ --bg:#202124;--panel:#292b2f;--panel2:#34373c;--line:#45484e;
+ --text:#e8eaed;--muted:#aeb4bb;--accent:#72b7ff;--accent2:#3478bd;
+ --cell:28px;--row:22px;
+}
+body{font:13px/1.35 "Segoe UI",Roboto,Arial,sans-serif;background:var(--bg)}
+.app{grid-template-rows:25px 43px 43px minmax(0,1fr) 25px}
+.menubar{display:flex;align-items:center;gap:0;padding:0 9px;background:#242629;border-bottom:1px solid #17191c;color:#d9dce0;font-size:12px;user-select:none}
+.menubar>span:not(.menu-spacer):not(.menu-caption){padding:4px 10px;border-radius:3px}
+.menubar>span:not(.menu-spacer):not(.menu-caption):hover{background:#3b3e43}
+.menu-spacer{flex:1}.menu-caption{color:#858b93;font-size:11px;padding-right:8px}
+.top{padding:0 10px;gap:8px;background:#2b2d31;border-bottom:1px solid #17191c}
+.brand{font-size:14px;color:#8dc5ff;letter-spacing:0}.brand span{color:#d7dbe0}
+#songTitle{font-size:12px;color:#c7cbd1;border-left:1px solid #4b4e54;padding-left:12px}
+.top button,.toolbar button{border-radius:3px;padding:5px 9px;background:#3a3d42;border-color:#555960;box-shadow:inset 0 1px #ffffff08}
+.top button:hover,.toolbar button:hover{background:#484c53;border-color:#7b9cbd}
+button.primary{background:#276ba8;border-color:#3985c8;color:white}
+.toolbar{padding:5px 9px;gap:5px;background:#303237;border-bottom:1px solid #17191c;overflow-x:auto}
+.toolbar label{font-size:11px;white-space:nowrap}
+.toolbar input{height:25px;padding:3px 5px;border-radius:3px}
+.toolbar input[type=range]{height:15px}
+.toolbar .sep{height:25px;border-color:#555960}
+.main{grid-template-columns:220px minmax(400px,1fr) 255px;background:#202124}
+.sidebar,.inspector{background:#292b2f;padding:9px;border-color:#17191c;scrollbar-color:#555b63 #292b2f}
+.inspector{border-left:1px solid #17191c}
+h3{font-size:10px;letter-spacing:.8px;color:#9da5af;margin:3px 0 8px}
+.section{padding-bottom:10px;margin-bottom:10px;border-color:#41444a}
+.layer{padding:5px 6px;margin:2px 0;border-radius:3px;font-size:12px}
+.layer.active{background:#35475a;border-color:#4f83b4;box-shadow:inset 2px 0 #78baff}
+.layer .mini{border-radius:3px}
+.field{margin:7px 0;gap:3px}
+.field label{font-size:11px;color:#aeb4bb}
+.field input,.field select{border-radius:3px;background:#1e2023;border-color:#50545b;padding:5px}
+button{border-radius:3px}
+.work{background:#1e2023}
+.timeline{height:28px;background:#292c30;padding-left:58px;border-color:#111315}
+.tick{font-size:10px;color:#a4abb4;border-color:#4b5057}
+.editor{background:#1e2023}
+.piano{background:#292c30;border-color:#111315}
+.key{height:var(--row);padding-top:3px;font-size:10px;border-color:#3b3e44;color:#d0d4d9}
+.key.black{background:#17191c;color:#e0e3e7}
+.grid{background-color:#202226;background-image:linear-gradient(to right,#383c42 1px,transparent 1px),linear-gradient(to bottom,#30343a 1px,transparent 1px)}
+.measure{border-left-color:#68727d}
+.note{border-radius:2px;background:#4b9bd7;border:1px solid #a3d6ff;box-shadow:0 1px 2px #0009}
+.note.selected{outline:2px solid #f5f8fb}
+.note.out{background:#bc8751;border-color:#f0c28e}
+.status{background:#292b2f;border-color:#17191c;font-size:10px;color:#aeb4bb}
+.modal{backdrop-filter:blur(2px)}
+.dialog{border-radius:5px;background:#2c2f34;border-color:#555a62}
+.light{--bg:#e8eaed;--panel:#f4f5f6;--panel2:#e4e7ea;--line:#c6cbd1;--text:#202124;--muted:#5f6872;--accent:#2878bd;--accent2:#276ba8}
+.light .menubar{background:#e2e5e9;color:#25282c;border-color:#c3c8ce}
+.light .top,.light .toolbar,.light .status{background:#f0f2f4}
+.light .main,.light .work,.light .editor{background:#f6f7f8}
+.light .sidebar,.light .inspector{background:#eef0f2;border-color:#c7cbd1}
+.light .grid{background-color:#fafbfc;background-image:linear-gradient(to right,#d6dbe0 1px,transparent 1px),linear-gradient(to bottom,#e0e4e8 1px,transparent 1px)}
+.light .piano,.light .timeline{background:#e8ebee}
+.light input,.light select{background:white;color:#202124;border-color:#c2c8cf}
+.blackout .menubar{background:#000;border-color:#222}
+@media(max-width:1050px){.main{grid-template-columns:190px minmax(320px,1fr)}.inspector{display:none}}
+@media(max-width:720px){.main{grid-template-columns:1fr}.sidebar{display:none}.menubar .menu-caption{display:none}.toolbar{overflow-x:auto}}
+
+
+/* Philipiocmd green-black theme */
+body.philipiocmd{--bg:#0b120e;--panel:#111c15;--panel2:#1a2a20;--line:#2b4433;--text:#e8f5eb;--muted:#9ab4a0;--accent:#70e39a;--accent2:#269b55;background:var(--bg);color:var(--text)}
+.philipiocmd .menubar{background:#0c1710;color:#cfe8d5;border-color:#203b29}
+.philipiocmd .menubar>span:not(.menu-spacer):not(.menu-caption):hover{background:#1c3424}
+.philipiocmd .top{background:#101c14;border-color:#203b29}.philipiocmd .brand{color:#70e39a}.philipiocmd .brand span{color:#e0f0e4}
+.philipiocmd #songTitle{color:#b9d2c0;border-color:#31503a}.philipiocmd .toolbar{background:#142219;border-color:#203b29}
+.philipiocmd .top button,.philipiocmd .toolbar button{background:#1c2d22;border-color:#355640;color:#e8f5eb}
+.philipiocmd .top button:hover,.philipiocmd .toolbar button:hover{background:#294432;border-color:#70e39a}
+.philipiocmd button.primary{background:#269b55;border-color:#42c875;color:#04140a}
+.philipiocmd .main,.philipiocmd .work,.philipiocmd .editor{background:#0d1711}
+.philipiocmd .sidebar,.philipiocmd .inspector{background:#111c15;border-color:#203b29;scrollbar-color:#355640 #111c15}
+.philipiocmd h3{color:#9ab4a0}.philipiocmd .section{border-color:#263d2d}
+.philipiocmd .layer.active{background:#1d3826;border-color:#438354;box-shadow:inset 2px 0 #70e39a}
+.philipiocmd .field label{color:#a9c1af}
+.philipiocmd .field input,.philipiocmd .field select,.philipiocmd input,.philipiocmd select{background:#0b150e;color:#e8f5eb;border-color:#355640}
+.philipiocmd .timeline,.philipiocmd .piano{background:#142219;border-color:#203b29}
+.philipiocmd .tick{color:#9ab4a0;border-color:#355640}.philipiocmd .key{color:#cfe2d2;border-color:#263d2d}
+.philipiocmd .key.black{background:#09110c;color:#dceee0}
+.philipiocmd .grid{background-color:#0d1711;background-image:linear-gradient(to right,#233b2a 1px,transparent 1px),linear-gradient(to bottom,#1e3224 1px,transparent 1px)}
+.philipiocmd .measure{border-left-color:#52795c}.philipiocmd .note{background:#35ad63;border-color:#9af0b5;box-shadow:0 1px 3px #0009}
+.philipiocmd .note.selected{outline-color:#f1fff4}.philipiocmd .status{background:#101c14;border-color:#203b29;color:#a9c1af}
+.philipiocmd .dialog{background:#111c15;border-color:#355640}
+
+
+/* Creator popup is deliberately independent of the selected app theme */
+.promo-overlay{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(0,0,0,.8);backdrop-filter:blur(7px)}
+.promo-overlay.open{display:flex;animation:promoFade .2s ease-out}
+.promo-dialog{position:relative;width:min(510px,94vw);padding:34px 30px 25px;border:1px solid #376b47;border-radius:18px;background:radial-gradient(ellipse at 100% 0%,#1b3a27 0%,#111d15 48%,#0b120e 100%);color:#e8f5eb;box-shadow:0 24px 90px #000b;text-align:center}
+.promo-dialog:before{content:"";display:block;width:54px;height:4px;margin:0 auto 22px;border-radius:9px;background:linear-gradient(90deg,#269b55,#83f0a8)}
+.promo-kicker{font:700 11px/1.2 "Space Grotesk","Segoe UI",sans-serif;letter-spacing:2px;text-transform:uppercase;color:#83e9a3}
+.promo-dialog h2{margin:12px 0 10px;font:700 clamp(23px,5vw,31px)/1.12 "Space Grotesk","Segoe UI",sans-serif;letter-spacing:-.8px;color:#f0fff3}
+.promo-dialog p{margin:0 auto;max-width:410px;color:#b5cdbb;font:14px/1.7 "Segoe UI",sans-serif}
+.promo-cta{display:flex;align-items:center;justify-content:center;gap:12px;margin:25px auto 12px;padding:15px 20px;width:100%;border:1px solid #5bdd83;border-radius:10px;background:linear-gradient(135deg,#36b968,#21894a);color:#04140a;text-decoration:none;font:800 14px/1 "Space Grotesk","Segoe UI",sans-serif;letter-spacing:1px;box-shadow:0 8px 25px #1c9b4a40;transition:transform .18s,filter .18s}
+.promo-cta:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.promo-dismiss{border:0;background:transparent;color:#9ab4a0;font:600 12px "Segoe UI",sans-serif}
+.promo-dismiss:hover{background:transparent;color:#e8f5eb;border:0}
+.promo-x{position:absolute;top:10px;right:11px;width:32px;height:32px;padding:0;border:0;border-radius:50%;background:#ffffff0d;color:#b5cdbb;font-size:22px}
+.promo-x:hover{background:#ffffff1b;border:0}
+@keyframes promoFade{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.promo-overlay.open{animation:none}.promo-cta{transition:none}}
+
 </style></head>
 <body><div class="app">
-<header class="top"><div class="brand">♫ OpenNBS <span>Web Studio</span></div><span id="songTitle">Untitled song</span><div class="spacer"></div><button id="newBtn">New</button><button id="openBtn">Open</button><button id="saveBtn" class="primary">Save .nbs</button><button id="themeBtn">Theme</button><input id="fileInput" type="file" accept=".nbs,.mid,.midi,.json" hidden><input id="soundInput" type="file" accept="audio/*,.ogg,.wav,.mp3" hidden></header>
+<nav class="menubar" aria-label="Application menu"><span>File</span><span>Edit</span><span>View</span><span>Song</span><span>Layers</span><span>Tools</span><span>Help</span><span class="menu-spacer"></span><span class="menu-caption">OpenNBS · Note Block Studio</span></nav>
+<header class="top"><div class="brand">♫ OpenNBS <span>Web Studio</span></div><span id="songTitle">Untitled song</span><div class="spacer"></div><button id="newBtn">New</button><button id="openBtn">Open</button><button id="saveBtn" class="primary">Save .nbs</button><button id="themeBtn">Theme: Philipiocmd</button><button id="sitePromoBtn" title="About this project">About this project</button><input id="fileInput" type="file" accept=".nbs,.mid,.midi,.json" hidden><input id="soundInput" type="file" accept="audio/*,.ogg,.wav,.mp3" hidden></header>
 <nav class="toolbar">
 <button id="undoBtn" title="Undo">↶</button><button id="redoBtn" title="Redo">↷</button><span class="sep"></span>
 <button id="playBtn" class="primary">▶ Play</button><button id="stopBtn">■ Stop</button><label>Tempo <input id="tempo" type="number" min="1" max="1000" value="10"> t/s</label><label>Volume <input id="master" type="range" min="0" max="100" value="75"></label><span class="sep"></span>
@@ -24,12 +130,24 @@
 <aside class="inspector"><h3>Note / Layer Inspector</h3><div id="inspect"><p class="empty">Select a note or layer to edit its properties.</p></div><div class="section" style="margin-top:20px"><h3>Quick actions</h3><button id="selectAll" style="width:100%;margin:3px 0">Select all notes</button><button id="deleteSelected" style="width:100%;margin:3px 0">Delete selected</button><button id="transposeUp" style="width:100%;margin:3px 0">Transpose +1 semitone</button><button id="transposeDown" style="width:100%;margin:3px 0">Transpose −1 semitone</button></div><div class="section"><h3>Macros</h3><button id="octaveUp" style="width:100%;margin:3px 0">Octave +1</button><button id="octaveDown" style="width:100%;margin:3px 0">Octave −1</button><button id="velocity" style="width:100%;margin:3px 0">Set velocity 100%</button></div></aside>
 </main><footer class="status"><span id="status">Ready</span><span id="stats">0 notes · 0 layers</span><span class="right" id="saveStatus">Autosave enabled</span></footer></div>
 <div class="modal" id="modal"><div class="dialog"><h2 id="modalTitle">Notice</h2><p id="modalText"></p><div class="actions"><button id="modalClose">Close</button></div></div></div>
+
+<div class="promo-overlay" id="promoOverlay" aria-hidden="true">
+ <section class="promo-dialog" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+  <button class="promo-x" id="promoCloseX" aria-label="Close popup">×</button>
+  <div class="promo-kicker">A little note from the creator</div>
+  <h2 id="promoTitle">A lot of work went into this project.</h2>
+  <p>I’ve put a lot of time and effort into building this, and I’d really appreciate it if you checked out my website. You can find my other projects and creations there too.</p>
+  <a class="promo-cta" href="https://philipiocmd.github.io" target="_blank" rel="noopener noreferrer">CHECK OUT MY WEBSITE <span aria-hidden="true">↗</span></a>
+  <button class="promo-dismiss" id="promoClose">Maybe later</button>
+ </section>
+</div>
+
 <script type="module">
 const $=id=>document.getElementById(id);
 const instruments=['Harp','Double Bass','Bass Drum','Snare Drum','Click','Guitar','Flute','Bell','Chime','Xylophone','Iron Xylophone','Cow Bell','Didgeridoo','Bit','Banjo','Pling','Trumpet','Exposed Trumpet','Weathered Trumpet','Oxidized Trumpet'];
 const soundFiles=['harp2','bassattack','bd','snare','hat','guitar','flute','bell','icechime','xylobone','iron_xylophone','cow_bell','didgeridoo','bit','banjo','pling','trumpet','trumpet_exposed','trumpet_weathered','trumpet_oxidized'];
 let song={title:'Untitled song',author:'',originalAuthor:'',description:'',tempo:10,timeSig:4,layers:[],notes:[],length:128,customInstruments:[]};
-let activeLayer=0,placementInstrument=0,selected=new Set(),undoStack=[],redoStack=[],playing=false,playTimer=null,audio=null,playTick=0,master=.75,theme=0,drag=null;
+let activeLayer=0,placementInstrument=0,selected=new Set(),undoStack=[],redoStack=[],playing=false,playTimer=null,audio=null,playTick=0,master=.75,theme=3,drag=null;
 function layer(name='Layer 1',inst=0){return {name,instrument:inst,volume:100,stereo:100,muted:false,solo:false,locked:false};}
 song.layers=[layer()];
 function refreshPlacementInstrument(){
@@ -193,8 +311,58 @@ function decodeNBS(buf){
 function download(blob,name){let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
 function saveNBS(){let data=encodeNBS();download(new Blob([data],{type:'application/octet-stream'}),(song.title||'song').replace(/[^\w -]/g,'')+'.nbs');setStatus('NBS file exported')}
 function openFile(file){let ext=file.name.split('.').pop().toLowerCase();file.arrayBuffer().then(buf=>{try{if(ext==='nbs'){snapshot();song=decodeNBS(buf);sampleBuffers.clear();activeLayer=0;selected.clear();render();setStatus('Opened '+file.name)}else if(ext==='mid'||ext==='midi'){importMidi(buf)}else if(ext==='json'){let data=JSON.parse(new TextDecoder().decode(buf));snapshot();song=data;sampleBuffers.clear();render()}else throw Error('Unsupported file type')}catch(e){alert('Could not open file: '+e.message)}})}
-function importMidi(buf){let d=new DataView(buf),p=0;const u8=()=>d.getUint8(p++),u16=()=>{let x=d.getUint16(p);p+=2;return x},u32=()=>{let x=d.getUint32(p);p+=4;return x},vlq=()=>{let v=0,b;do{b=u8();v=(v<<7)|(b&127)}while(b&128);return v};if(String.fromCharCode(u8(),u8(),u8(),u8())!=='MThd')throw Error('Invalid MIDI');let hlen=u32(),format=u16(),tracks=u16(),division=u16();p=8+hlen;let ns=[],maxTick=0,tempo=500000,trackNo=0;for(let tr=0;tr<tracks;tr++){if(String.fromCharCode(u8(),u8(),u8(),u8())!=='MTrk')throw Error('Invalid MIDI track');let len=u32(),end=p+len,tick=0,running=0,active=new Map();while(p<end){tick+=vlq();let st=u8();if(st<128){p--;st=running}else running=st;if(st===255){let type=u8(),l=vlq();if(type===81&&l===3)tempo=(u8()<<16)|(u8()<<8)|u8();else p+=l;continue}if(st===240||st===247){p+=vlq();continue}let cmd=st&240,ch=st&15,a=u8(),b=(cmd===192||cmd===208)?0:u8();if(cmd===144&&b>0){active.set(a,{tick,key:a,vel:b,ch})}else if(cmd===128||(cmd===144&&b===0)){let n=active.get(a);if(n){ns.push({...n,end:tick,track:trackNo});active.delete(a)}}}p=end;trackNo++}
- let ppq=division||480, tps=10;let tempoTicks=ppq*1000000/tempo;let scale=tps/tempoTicks;let layers=[];let trackCount=Math.max(1,...ns.map(n=>n.track+1));for(let i=0;i<trackCount;i++)layers.push(layer('MIDI Track '+(i+1),0));let converted=ns.map(n=>({id:crypto.randomUUID(),tick:Math.round(n.tick*scale),key:Math.max(0,Math.min(87,n.key-21)),layer:n.track,duration:Math.max(1,Math.round((n.end-n.tick)*scale)),velocity:Math.round(n.vel/127*100),panning:100}));snapshot();song.layers=layers;song.notes=converted;song.tempo=tps;song.length=Math.max(128,...converted.map(n=>n.tick+n.duration));activeLayer=0;render();setStatus('Imported MIDI. Review pitch and timing mappings.')}
+function importMidi(buf){
+ const view=new DataView(buf);let p=0;
+ const need=n=>{if(p+n>view.byteLength)throw new Error('MIDI file ended unexpectedly')};
+ const u8=()=>{need(1);return view.getUint8(p++)};
+ const u16=()=>{need(2);const v=view.getUint16(p,false);p+=2;return v};
+ const u32=()=>{need(4);const v=view.getUint32(p,false);p+=4;return v};
+ const text4=()=>String.fromCharCode(u8(),u8(),u8(),u8());
+ const vlq=limit=>{let v=0,b,count=0;do{if(limit!==undefined&&p>=limit)throw new Error('Invalid MIDI variable-length value');b=u8();v=(v<<7)|(b&127);if(++count>4)throw new Error('Invalid MIDI variable-length value')}while(b&128);return v};
+ if(text4()!=='MThd')throw new Error('This is not a valid Standard MIDI file.');
+ const headerLength=u32();if(headerLength<6)throw new Error('The MIDI header is incomplete.');
+ const format=u16(),trackCount=u16(),division=u16();if(headerLength>6){need(headerLength-6);p+=headerLength-6}
+ if(!trackCount)throw new Error('The MIDI file contains no tracks.');
+ if(division&0x8000)throw new Error('SMPTE-timed MIDI files are not supported. Export using PPQ timing.');
+ const ppq=division||480,notes=[],tempos=[{tick:0,micros:500000}];
+ for(let tr=0;tr<trackCount;tr++){
+  if(text4()!=='MTrk')throw new Error('A MIDI track is missing its MTrk header.');
+  const len=u32(),end=p+len;if(end>view.byteLength)throw new Error('A MIDI track is truncated.');
+  let tick=0,running=0;const active=new Map();
+  while(p<end){
+   tick+=vlq(end);let status=u8(),first=null;
+   if(status<128){if(!running)throw new Error('Invalid MIDI running status.');first=status;status=running}
+   else if(status<240)running=status;
+   if(status===255){
+    const type=u8(),size=vlq(end);if(p+size>end)throw new Error('Invalid MIDI meta event.');
+    if(type===0x51&&size===3){const micros=(u8()<<16)|(u8()<<8)|u8();if(micros)tempos.push({tick,micros})}
+    else p+=size;
+    continue;
+   }
+   if(status===240||status===247){const size=vlq(end);if(p+size>end)throw new Error('Invalid MIDI system event.');p+=size;running=0;continue}
+   if(status>=240)throw new Error('Unsupported MIDI system message.');
+   const command=status&240,channel=status&15,a=first===null?u8():first,b=(command===192||command===208)?0:u8();
+   if(a>127||b>127)throw new Error('Invalid MIDI data byte.');
+   const key=channel+':'+a;
+   if(command===144&&b>0){if(!active.has(key))active.set(key,[]);active.get(key).push({tick,key:a,velocity:b,track:tr})}
+   else if(command===128||(command===144&&b===0)){const q=active.get(key);if(q&&q.length){const n=q.shift();notes.push({...n,end:tick})}}
+  }
+  p=end;
+  for(const q of active.values())for(const n of q)notes.push({...n,end:Math.max(tick,n.tick+1)});
+ }
+ if(!notes.length)throw new Error('No playable notes were found in this MIDI file.');
+ tempos.sort((a,b)=>a.tick-b.tick);
+ const map=[];let lastTick=0,lastMicros=500000,seconds=0;
+ for(const t of tempos){if(t.tick<lastTick)continue;seconds+=(t.tick-lastTick)*lastMicros/(ppq*1000000);lastTick=t.tick;lastMicros=t.micros;map.push({tick:lastTick,seconds,micros:lastMicros})}
+ if(!map.length||map[0].tick!==0)map.unshift({tick:0,seconds:0,micros:500000});
+ const toSeconds=t=>{let s=map[0];for(const x of map){if(x.tick>t)break;s=x}return s.seconds+(t-s.tick)*s.micros/(ppq*1000000)};
+ const tps=10,trackCountActual=Math.max(1,...notes.map(n=>n.track+1));
+ const layers=Array.from({length:trackCountActual},(_,i)=>layer('MIDI Track '+(i+1),0));
+ const converted=notes.map(n=>{const a=Math.round(toSeconds(n.tick)*tps),b=Math.round(toSeconds(n.end)*tps);return {id:crypto.randomUUID(),tick:a,key:n.key-21,layer:n.track,instrument:0,duration:Math.max(1,b-a),velocity:Math.round(n.velocity/127*100),panning:100,pitch:0}}).filter(n=>n.key>=0&&n.key<=87);
+ if(!converted.length)throw new Error('The MIDI notes were outside the supported piano range.');
+ snapshot();song.layers=layers;song.notes=converted;song.tempo=tps;song.length=Math.max(128,...converted.map(n=>n.tick+n.duration));activeLayer=0;selected.clear();render();
+ setStatus(`Imported ${converted.length} notes from ${trackCount} MIDI track${trackCount===1?'':'s'}.`);
+}
 function exportMIDI(){let notes=song.notes.slice().sort((a,b)=>a.tick-b.tick);let ppq=480,tempo=Math.round(1000000/song.tempo),events=[];events.push({t:0,b:[255,81,3,(tempo>>16)&255,(tempo>>8)&255,tempo&255]});for(let n of notes){let t=Math.round(n.tick/song.tempo*1e6/(tempo/ppq));let end=t+Math.max(1,Math.round(n.duration/song.tempo*1e6/(tempo/ppq)));let pitch=Math.max(0,Math.min(127,n.key+21));events.push({t,b:[0x90,pitch,Math.round(n.velocity/100*127)]},{t:end,b:[0x80,pitch,0]})}events.sort((a,b)=>a.t-b.t);let bytes=[77,84,104,100,0,0,0,6,0,1,0,1,1,224,77,84,114,107],track=[];let prev=0;function vl(v){let a=[v&127];while((v>>=7)){a.unshift((v&127)|128)}return a}for(let e of events){track.push(...vl(e.t-prev),...e.b);prev=e.t}track.push(0,255,47,0);let len=track.length;bytes.push((len>>>24)&255,(len>>>16)&255,(len>>>8)&255,len&255,...track);download(new Blob([new Uint8Array(bytes)],{type:'audio/midi'}),(song.title||'song')+'.mid')}
 function exportJSON(){download(new Blob([JSON.stringify(song,null,2)],{type:'application/json'}),(song.title||'song')+'.json')}
 function crc32(data){let c=~0;for(let b of data){c^=b;for(let k=0;k<8;k++)c=(c>>>1)^((c&1)?0xEDB88320:0)}return (~c)>>>0}
@@ -285,13 +453,29 @@ for(const [id,promise] of promises)buffers.set(id,await promise);
 }
 $('placeInstrument').onchange=()=>{placementInstrument=Number($('placeInstrument').value);setStatus('New notes will use '+(instruments[placementInstrument]||song.customInstruments?.[placementInstrument-20]?.name||'selected instrument'))};
 $('modalClose').onclick=()=>$('modal').style.display='none';
+
+function openPromo(){const o=$('promoOverlay');o.classList.add('open');o.setAttribute('aria-hidden','false')}
+function closePromo(){const o=$('promoOverlay');o.classList.remove('open');o.setAttribute('aria-hidden','true')}
+$('sitePromoBtn').onclick=openPromo;$('promoClose').onclick=closePromo;$('promoCloseX').onclick=closePromo;
+$('promoOverlay').addEventListener('click',e=>{if(e.target===$('promoOverlay'))closePromo()});
+window.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('promoOverlay').classList.contains('open'))closePromo()});
+try{const key='philipiocmd-opennbs-promo-seen-v1';if(!localStorage.getItem(key)){openPromo();localStorage.setItem(key,'1')}}catch(e){}
+
 $('newBtn').onclick=()=>{if(confirm('Create a new song? Unsaved work is autosaved in this browser.')){snapshot();song={title:'Untitled song',author:'',originalAuthor:'',description:'',tempo:10,timeSig:4,layers:[layer()],notes:[],length:128,customInstruments:[]};placementInstrument=0;activeLayer=0;selected.clear();render()}};
 $('openBtn').onclick=()=>$('fileInput').click();$('fileInput').onchange=e=>{if(e.target.files[0])openFile(e.target.files[0]);e.target.value=''};
 $('saveBtn').onclick=saveNBS;$('playBtn').onclick=play;$('stopBtn').onclick=stop;$('undoBtn').onclick=undo;$('redoBtn').onclick=redo;$('addLayer').onclick=$('addLayer2').onclick=addLayer;
 $('midiBtn').onclick=()=>$('fileInput').click();$('exportMidi').onclick=exportMIDI;$('zipBtn').onclick=exportJSON;$('datapackBtn').onclick=exportDatapack;$('mp3Btn').onclick=exportMP3;$('soundBtn').onclick=()=>$('soundInput').click();$('soundInput').onchange=async e=>{const f=e.target.files[0];if(!f)return;const data=await new Promise((res,rej)=>{let r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(f)});snapshot();song.customInstruments=song.customInstruments||[];song.customInstruments.push({name:f.name.replace(/\.[^.]+$/,''),fileName:f.name,data,key:45});placementInstrument=20+song.customInstruments.length-1;sampleBuffers.clear();render();setStatus('Custom sound imported');e.target.value=''};
 $('tempo').onchange=()=>{snapshot();song.tempo=Math.max(1,Math.min(1000,Number($('tempo').value)||10));render()};$('title').onchange=()=>{song.title=$('title').value;render()};$('author').onchange=()=>song.author=$('author').value;$('original').onchange=()=>song.originalAuthor=$('original').value;$('description').onchange=()=>song.description=$('description').value;$('timesig').onchange=()=>{snapshot();song.timeSig=Number($('timesig').value);render()};
 $('zoom').oninput=render;$('bars').onchange=render;$('master').oninput=e=>master=Number(e.target.value)/100;
-$('themeBtn').onclick=()=>{theme=(theme+1)%3;document.body.classList.toggle('light',theme===1);document.body.classList.toggle('blackout',theme===2);$('themeBtn').textContent=['Theme: Dark','Theme: Light','Theme: Blackout'][theme]};
+function applyTheme(){
+ const names=['Theme: Desktop','Theme: Light','Theme: Blackout','Theme: Philipiocmd'];
+ document.body.classList.toggle('light',theme===1);
+ document.body.classList.toggle('blackout',theme===2);
+ document.body.classList.toggle('philipiocmd',theme===3);
+ $('themeBtn').textContent=names[theme];
+}
+applyTheme();
+$('themeBtn').onclick=()=>{theme=(theme+1)%4;applyTheme()};
 $('selectAll').onclick=()=>{selected=new Set(song.notes.map(n=>n.id));render()};$('deleteSelected').onclick=()=>{if(!selected.size)return;snapshot();song.notes=song.notes.filter(n=>!selected.has(n.id));selected.clear();render()};
 function transpose(v){if(!selected.size)return;snapshot();song.notes.forEach(n=>{if(selected.has(n.id))n.key=Math.max(0,Math.min(87,n.key+v))});render()}
 $('transposeUp').onclick=()=>transpose(1);$('transposeDown').onclick=()=>transpose(-1);$('octaveUp').onclick=()=>transpose(12);$('octaveDown').onclick=()=>transpose(-12);$('velocity').onclick=()=>{if(!selected.size)return;snapshot();song.notes.forEach(n=>{if(selected.has(n.id))n.velocity=100});render()};
